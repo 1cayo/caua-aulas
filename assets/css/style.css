@@ -81,7 +81,9 @@
 }
 
 /* 3. Reset e Estilos Base */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -94,7 +96,8 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
-html, body {
+html,
+body {
   width: 100%;
   max-width: 100%;
   overflow-x: hidden;
@@ -222,7 +225,8 @@ button {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   padding: 0 38px;
-  border-radius: 0; /* Cantos industriais retos */
+  border-radius: 0;
+  /* Cantos industriais retos */
   box-shadow: var(--shadow-btn);
   white-space: normal;
   max-width: 100%;
@@ -371,7 +375,8 @@ button {
   background-color: var(--color-ciano-pulso);
   border: 2px solid var(--color-ciano-pulso);
   color: var(--color-noite);
-  border-radius: 0; /* Cantos industriais retos */
+  border-radius: 0;
+  /* Cantos industriais retos */
   text-transform: uppercase;
   letter-spacing: 0.06em;
   white-space: nowrap;
@@ -475,19 +480,18 @@ button {
   inset: 0;
   pointer-events: none;
   opacity: 0.07;
-  background-image: repeating-linear-gradient(
-    180deg,
-    rgba(255, 244, 220, 0.4) 0px,
-    rgba(255, 244, 220, 0.4) 1px,
-    transparent 1px,
-    transparent 20px
-  );
+  background-image: repeating-linear-gradient(180deg,
+      rgba(255, 244, 220, 0.4) 0px,
+      rgba(255, 244, 220, 0.4) 1px,
+      transparent 1px,
+      transparent 20px);
   mask-image: radial-gradient(circle at 70% 50%, black 0%, transparent 75%);
   -webkit-mask-image: radial-gradient(circle at 70% 50%, black 0%, transparent 75%);
 }
 
 .hero-glow-back {
-  display: none; /* Removido glow artificial genérico */
+  display: none;
+  /* Removido glow artificial genérico */
 }
 
 .hero-grid {
@@ -591,7 +595,8 @@ button {
   position: relative;
   width: 100%;
   max-width: 460px;
-  border-radius: 0; /* Moldura reta de amplificador / poster */
+  border-radius: 0;
+  /* Moldura reta de amplificador / poster */
   padding: 4px;
   background-color: var(--surface-card);
   border: 2px solid var(--border-medium);
@@ -625,12 +630,10 @@ button {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    180deg,
-    transparent 60%,
-    rgba(5, 13, 41, 0.75) 90%,
-    rgba(5, 13, 41, 0.92) 100%
-  );
+  background: linear-gradient(180deg,
+      transparent 60%,
+      rgba(5, 13, 41, 0.75) 90%,
+      rgba(5, 13, 41, 0.92) 100%);
   pointer-events: none;
 }
 
@@ -702,8 +705,10 @@ button {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--border-subtle);
-  border-top: 4px solid var(--color-ciano-pulso); /* Tarja de palco School of Rock */
-  border-radius: 0; /* Cantos industriais retos */
+  border-top: 4px solid var(--color-ciano-pulso);
+  /* Tarja de palco School of Rock */
+  border-radius: 0;
+  /* Cantos industriais retos */
   padding: 40px;
   position: relative;
   box-shadow: var(--shadow-card);
@@ -721,7 +726,8 @@ button {
 .card-pill-tag {
   align-self: flex-start;
   padding: 4px 12px;
-  border-radius: 0; /* Tag retangular */
+  border-radius: 0;
+  /* Tag retangular */
   background: rgba(0, 182, 214, 0.15);
   border: 1px solid var(--color-ciano-pulso);
   color: var(--color-ciano-pulso);
@@ -736,7 +742,8 @@ button {
 .instrumento-icon-box {
   width: 60px;
   height: 60px;
-  border-radius: 0; /* Moldura angular */
+  border-radius: 0;
+  /* Moldura angular */
   background-color: #FFFFFF;
   display: flex;
   align-items: center;
@@ -780,7 +787,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 48%;
+  object-position: center 72%;
   display: block;
   transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s ease;
 }
@@ -863,7 +870,8 @@ button {
 
 .about-photo-card {
   position: relative;
-  border-radius: 0; /* Moldura reta */
+  border-radius: 0;
+  /* Moldura reta */
   overflow: hidden;
   border: 2px solid var(--border-medium);
   border-top: 4px solid var(--color-ciano-pulso);
@@ -964,7 +972,8 @@ button {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--border-subtle);
-  border-top: 4px solid var(--color-azul-corda); /* Accent rocker */
+  border-top: 4px solid var(--color-azul-corda);
+  /* Accent rocker */
   border-radius: 0;
   padding: 32px 26px;
   display: flex;
@@ -1149,7 +1158,8 @@ button {
 .cta-banner {
   background-color: var(--color-azul-palco);
   border: 2px solid var(--border-medium);
-  border-left: 8px solid var(--color-ciano-pulso); /* Detalhe industrial de palco */
+  border-left: 8px solid var(--color-ciano-pulso);
+  /* Detalhe industrial de palco */
   border-radius: 0;
   padding: 60px 44px;
   text-align: center;
@@ -1203,7 +1213,8 @@ button {
   font-weight: 900;
   height: 62px;
   padding: 0 40px;
-  border-radius: 0; /* Cantos industriais retos */
+  border-radius: 0;
+  /* Cantos industriais retos */
   box-shadow: var(--shadow-card);
   display: inline-flex;
   align-items: center;
@@ -1527,6 +1538,7 @@ button {
    depoimentos em carrossel fluido e botões imponentes de palco.
    ========================================================================== */
 @media (max-width: 768px) {
+
   /* Header Fixo com Sofisticação Desktop */
   .header {
     padding: 12px 0;
@@ -2064,7 +2076,7 @@ button {
     margin-bottom: 36px;
   }
 
-  .footer-grid > div:first-child {
+  .footer-grid>div:first-child {
     grid-column: 1 / -1;
   }
 
@@ -2130,7 +2142,9 @@ button {
     font-size: 2.1rem;
   }
 
-  .btn-primary, .btn-cta-large, .nav-cta {
+  .btn-primary,
+  .btn-cta-large,
+  .nav-cta {
     font-size: 0.92rem;
     letter-spacing: 0.04em;
   }
