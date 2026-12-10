@@ -752,11 +752,11 @@ button {
   object-fit: contain;
 }
 
-/* Imagem minimalista centralizada no topo do card (sem preencher o card inteiro) */
+/* Imagem minimalista ocupando a largura do card na parte superior */
 .instrumento-media-box {
-  width: min(100%, 240px);
-  aspect-ratio: 5 / 4;
-  margin: 2px auto 24px;
+  width: 100%;
+  height: 190px;
+  margin: 2px 0 24px;
   position: relative;
   overflow: hidden;
   border-radius: 0;
@@ -1815,8 +1815,9 @@ button {
   }
 
   .instrumento-media-box {
-    width: min(100%, 215px);
-    margin: 0 auto 20px;
+    width: 100%;
+    height: 165px;
+    margin: 0 0 20px;
   }
 
   .instrumento-card .section-h3 {
